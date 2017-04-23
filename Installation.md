@@ -3,5 +3,7 @@
 2. Copy these two files to the system folder
 * If you want to this keyboard for all users in the system: copy to "/Library/Keyboard Layouts/"
 * If you want to this keyboard for only your login: copy to "~/Library/Keyboard Layouts/"
-
+3. Open System Preferences->Keyboard->Input Sources->
+4. Click "+" and browse to "Others" -> **KPRao/KGP/Nudi** and press **Add**
+ 
 
