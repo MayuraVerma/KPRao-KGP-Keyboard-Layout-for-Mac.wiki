@@ -5,11 +5,12 @@
 * If you want to this keyboard for only your login: copy to "~/Library/Keyboard Layouts/"
 3. Open System Preferences->Keyboard->Input Sources->
 4. Click "+" and browse to "Others" -> **KPRao/KGP/Nudi** and press **Add**</ br>
-![Add_keyboard](../tree/master/img/Add_keyboard.png)
+![Add_keyboard](https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/img/Add_keyboard.png)
+https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/img/Add_keyboard.png
 [[../tree/master/img/Add_keyboard.png|alt=Add_keyboard2]]
 5. Click on **Show Input menu in menu bar**</ br>
-![ready](../tree/master/img/ready.png)
-[[../tree/master/img/ready.png|alt=ready2]]
+![ready](https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/imgready.png)
+[[https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/img/ready.png|alt=ready2]]
 
 # Usage
 Now the **Kannada KPRao/KGP/Nudi** ready to use
