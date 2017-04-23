@@ -7,7 +7,7 @@
 4. Click "+" and browse to "Others" -> **KPRao/KGP/Nudi** and press **Add**<br />
 ![Add_keyboard](https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/img/Add_keyboard.png)
 5. Click on **Show Input menu in menu bar**<br />
-![ready](https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/imgready.png)
+![ready](https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/img/ready.png)
 
 # Usage
 Now the **Kannada KPRao/KGP/Nudi** ready to use
