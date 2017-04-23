@@ -8,7 +8,7 @@
 ![Add_keyboard](https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/img/Add_keyboard.png)
 5. Click on **Show Input menu in menu bar**<br />
 ![ready](https://raw.github.com/MayuraVerma/KPRao-KGP-Keyboard-Layout-for-Mac/master/img/ready.png)
-
+<br />
 # Usage
 Now the **Kannada KPRao/KGP/Nudi** ready to use
 1. Next to Date on the top bar, Keyboard menu should appear
