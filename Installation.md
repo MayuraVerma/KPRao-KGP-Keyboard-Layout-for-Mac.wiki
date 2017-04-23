@@ -5,9 +5,9 @@
 * If you want to this keyboard for only your login: copy to "~/Library/Keyboard Layouts/"
 3. Open System Preferences->Keyboard->Input Sources->
 4. Click "+" and browse to "Others" -> **KPRao/KGP/Nudi** and press **Add**
-![Add_keyboard](../../img/Add_keyboard.png)
+![Add_keyboard](../img/Add_keyboard.png)
 5. Click on **Show Input menu in menu bar**
-![ready](../../img/ready.png)
+![ready](../img/ready.png)
 
 # Usage
 Now the **Kannada KPRao/KGP/Nudi** ready to use
