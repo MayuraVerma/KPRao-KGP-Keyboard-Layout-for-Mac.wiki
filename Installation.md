@@ -7,6 +7,7 @@
 4. Click "+" and browse to "Others" -> **KPRao/KGP/Nudi** and press **Add**
 5. Click on **Show Input menu in menu bar**
 
+# Usage
 Now the **Kannada KPRao/KGP/Nudi** ready to use
 1. Next to Date on the top bar, Keyboard menu should appear
 2. Use **Option + Space** to switch between keyboard layout
